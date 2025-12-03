@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/DTUMOS-visualization/static/css/main.273f4ce8.css",
+    "main.js": "/DTUMOS-visualization/static/js/main.31bebd61.js",
+    "static/js/453.a27712c0.chunk.js": "/DTUMOS-visualization/static/js/453.a27712c0.chunk.js",
+    "static/js/879.06f092db.chunk.js": "/DTUMOS-visualization/static/js/879.06f092db.chunk.js",
+    "service-worker.js": "/DTUMOS-visualization/service-worker.js",
+    "index.html": "/DTUMOS-visualization/index.html",
+    "main.273f4ce8.css.map": "/DTUMOS-visualization/static/css/main.273f4ce8.css.map",
+    "main.31bebd61.js.map": "/DTUMOS-visualization/static/js/main.31bebd61.js.map",
+    "453.a27712c0.chunk.js.map": "/DTUMOS-visualization/static/js/453.a27712c0.chunk.js.map",
+    "879.06f092db.chunk.js.map": "/DTUMOS-visualization/static/js/879.06f092db.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.273f4ce8.css",
+    "static/js/main.31bebd61.js"
+  ]
+}
